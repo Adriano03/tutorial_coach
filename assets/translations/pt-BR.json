@@ -1,0 +1,8 @@
+{
+    "appName": "Palinha",
+    "withoutInternet": "Parece que você está sem internet! Verifique sua conexão e tente novamente.",
+    "unknownError": "Ocorreu um erro desconhecido. Tente novamente mais tarde.",
+    "messageTimeOut": "O servidor não respondeu a tempo! Tentar novamente.",
+    "genericError": "Ocorreu um erro. Tente novamente mais tarde.",
+    "souArtista": "SOU UM ARTISTA!"
+}
